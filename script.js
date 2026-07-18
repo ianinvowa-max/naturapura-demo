@@ -32,6 +32,13 @@ if (!document.querySelector('link[href^="/header-layout.css"]')) {
   document.head.append(headerLayoutStyles);
 }
 
+if (!document.querySelector('link[href="/organic-theme.css"]')) {
+  const organicThemeStyles = document.createElement('link');
+  organicThemeStyles.rel = 'stylesheet';
+  organicThemeStyles.href = '/organic-theme.css';
+  document.head.append(organicThemeStyles);
+}
+
 
 document.querySelector('.hero-content')?.remove();
 
@@ -308,7 +315,7 @@ if (catalogFilter && catalogGrid && window.location.pathname === '/catalog/') {
       const active = link.textContent.trim() === category;
       link.setAttribute('aria-pressed', String(active));
       link.style.cssText = active
-        ? 'color:#996666;font-weight:600;padding-left:8px'
+        ? 'color:#677062;font-weight:600;padding-left:8px'
         : 'color:#333333;font-weight:400;padding-left:0';
     });
   };
