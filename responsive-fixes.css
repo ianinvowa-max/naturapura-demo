@@ -1,0 +1,1 @@
+@media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}.about>*{min-width:0;max-width:100%}.about-photo img{display:block;width:100%!important;max-width:100%}}

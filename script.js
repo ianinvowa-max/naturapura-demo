@@ -39,6 +39,20 @@ if (!document.querySelector('link[href="/organic-theme.css"]')) {
   document.head.append(organicThemeStyles);
 }
 
+if (!document.querySelector('link[href="/redesign.css"]')) {
+  const redesignStyles = document.createElement('link');
+  redesignStyles.rel = 'stylesheet';
+  redesignStyles.href = '/redesign.css';
+  document.head.append(redesignStyles);
+}
+
+if (!document.querySelector('link[href="/responsive-fixes.css"]')) {
+  const responsiveFixes = document.createElement('link');
+  responsiveFixes.rel = 'stylesheet';
+  responsiveFixes.href = '/responsive-fixes.css';
+  document.head.append(responsiveFixes);
+}
+
 
 document.querySelector('.hero-content')?.remove();
 
